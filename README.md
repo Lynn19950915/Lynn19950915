@@ -7,12 +7,16 @@
     <th>Summary</th>
   </tr>
   <tr>
-    <td>2026/12/14</td>
-    <td><img src="https://img.shields.io/badge/Veggie_Pocket-8-lime?style=for-the-badge"> 新增導覽入口及手機版表單</td>
+    <td>2026/12/18</td>
+    <td><img src="https://img.shields.io/badge/Veggie_Pocket-9-lime?style=for-the-badge"> 條件篩選店家與卡片翻面</td>
     <!-- 跨行顯示的歷程摘要 -->
     <td rowspan="5">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Lynn19950915&theme=solarized&exclude=php,Zig">
     </td>
+  </tr>
+  <tr>
+    <td>2026/12/14</td>
+    <td><img src="https://img.shields.io/badge/Veggie_Pocket-8-lime?style=for-the-badge"> 新增導覽入口及手機版表單</td>
   </tr>
   <tr>
     <td>2026/11/08</td>
@@ -25,10 +29,6 @@
   <tr>
     <td>2026/10/28</td>
     <td><img src="https://img.shields.io/badge/Veggie_Pocket-5-lime?style=for-the-badge"> 加上區域、類型篩選及統計表</td>
-  </tr>
-  <tr>
-    <td>2026/10/22</td>
-    <td><img src="https://img.shields.io/badge/Veggie_Pocket-4-lime?style=for-the-badge"> 區分品牌 / 店家卡，調整 RWD</td>
   </tr>
 </table>
 
@@ -75,8 +75,8 @@
     <td>
       <a href="https://github.com/Lynn19950915/Veggie_Pocket"><img src="https://img.shields.io/badge/Veggie_Pocket-gray?style=for-the-badge"></a>
     </td>
-    <th><img src="https://img.shields.io/badge/8-lime?style=for-the-badge"></th>
-    <td>2026/12/14</td>
+    <th><img src="https://img.shields.io/badge/9-lime?style=for-the-badge"></th>
+    <td>2026/12/18</td>
     <td><img src="https://skillicons.dev/icons?i=python,css,html" width="93"></td>
   </tr>
 </table>
